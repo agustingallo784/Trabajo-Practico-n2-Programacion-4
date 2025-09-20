@@ -1,0 +1,30 @@
+@font-face {
+  font-family: 'DigitalCardsDemo';
+  src: url('/Practica/src/fuentes/DigitalCardsDemo.otf') format('opentype');
+ font-weight: normal;
+  font-style: normal;
+}
+
+.header :hover{
+  color: #969696;
+    transform: translateY(-5px);
+}
+
+.header {
+  font-family: 'DigitalCardsDemo', sans-serif;
+  background-color: #a7e0e2;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  height: 60px;
+  width: auto;
+}
